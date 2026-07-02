@@ -2,6 +2,33 @@
 
 All notable changes to the LaunchDarkly SSE Client for Ruby will be documented in this file. This project adheres to [Semantic Versioning](http://semver.org).
 
+## [2.7.0](https://github.com/bricks-software/ruby-eventsource/compare/2.6.0...2.7.0) (2026-07-02)
+
+
+### Features
+
+* Add ability to control SSE request method and body ([#51](https://github.com/bricks-software/ruby-eventsource/issues/51)) ([7c65c4b](https://github.com/bricks-software/ruby-eventsource/commit/7c65c4b41af2c281ea207f5863cf0d8f690ce354))
+* Add ability to disable retries ([#67](https://github.com/bricks-software/ruby-eventsource/issues/67)) ([f272b90](https://github.com/bricks-software/ruby-eventsource/commit/f272b9026b1b199fcc2e7b497be15e211f5d6bf5))
+* Allow providing HTTP client option settings ([#68](https://github.com/bricks-software/ruby-eventsource/issues/68)) ([1d9b31c](https://github.com/bricks-software/ruby-eventsource/commit/1d9b31c86792166061768d97dedfb7cfa31fabc5))
+* Expand version support for http.rb v6 ([#82](https://github.com/bricks-software/ruby-eventsource/issues/82)) ([2f8732a](https://github.com/bricks-software/ruby-eventsource/commit/2f8732a479d198be9b9e0ec90c63b8f4a5504830))
+* Provide access to HTTP headers on connect or error ([#77](https://github.com/bricks-software/ruby-eventsource/issues/77)) ([b50d660](https://github.com/bricks-software/ruby-eventsource/commit/b50d660ac78e20428bac452cbc1518999f4e2f5a))
+* Support dynamic query parameter on reconnect ([#74](https://github.com/bricks-software/ruby-eventsource/issues/74)) ([e6c76bf](https://github.com/bricks-software/ruby-eventsource/commit/e6c76bfbc3f101b90ccc52793e276772035f41d8))
+
+
+### Bug Fixes
+
+* Add `logger` as explicit dependency ([#61](https://github.com/bricks-software/ruby-eventsource/issues/61)) ([50efb0d](https://github.com/bricks-software/ruby-eventsource/commit/50efb0d8d6eae1c30d5fae138dfbaa230d57d3b3))
+* Bump minimum to ruby 3.1 ([#57](https://github.com/bricks-software/ruby-eventsource/issues/57)) ([93a9947](https://github.com/bricks-software/ruby-eventsource/commit/93a994783aa3aa922a213670a3c6183206d8bd8d))
+* Explicitly mark buffer variable as unfrozen ([#59](https://github.com/bricks-software/ruby-eventsource/issues/59)) ([ccf79af](https://github.com/bricks-software/ruby-eventsource/commit/ccf79af7a541c976298231b7a34c5f5bd0bd8fff))
+* Handle redirect on 301 and 307 ([7d342e7](https://github.com/bricks-software/ruby-eventsource/commit/7d342e7cad719d8c0c5e8e55bbda18792c58e1b4))
+* Pass through proxy user and password if present ([#69](https://github.com/bricks-software/ruby-eventsource/issues/69)) ([0bb36f3](https://github.com/bricks-software/ruby-eventsource/commit/0bb36f37fca76ed65748b594855be7d2569a6820))
+* Provide thread name for inspection ([#46](https://github.com/bricks-software/ruby-eventsource/issues/46)) ([191fd68](https://github.com/bricks-software/ruby-eventsource/commit/191fd68f539447fda22c4cbcdfe575984658780a))
+* Remove rake dependency from gemspec ([#53](https://github.com/bricks-software/ruby-eventsource/issues/53)) ([8be0ccc](https://github.com/bricks-software/ruby-eventsource/commit/8be0ccc1572aa6600e03833ac3d37a231b4c14f9))
+* Support field without colon in event ([7d342e7](https://github.com/bricks-software/ruby-eventsource/commit/7d342e7cad719d8c0c5e8e55bbda18792c58e1b4))
+* Update `force_encoding` to operate on unfrozen string ([#60](https://github.com/bricks-software/ruby-eventsource/issues/60)) ([0e2e80d](https://github.com/bricks-software/ruby-eventsource/commit/0e2e80dc1d6515c09546ab250d5122f87b3fa013))
+* Use `content_type.mime_type` instead of direct header access ([#36](https://github.com/bricks-software/ruby-eventsource/issues/36)) ([27170f6](https://github.com/bricks-software/ruby-eventsource/commit/27170f6e114824068194d1bb3c196a5688b65019))
+* Use in-place append for buffer concatenation to fix O(n^2) performance ([#80](https://github.com/bricks-software/ruby-eventsource/issues/80)) ([a7e6c23](https://github.com/bricks-software/ruby-eventsource/commit/a7e6c23835f6876d1db1a92dc479d75e8ffa0b67))
+
 ## [2.6.0](https://github.com/launchdarkly/ruby-eventsource/compare/2.5.1...2.6.0) (2026-03-26)
 
 
